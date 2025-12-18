@@ -1,0 +1,20 @@
+{
+    "actorSpecification": 1,
+    "name": "social-media-lead-scraper",
+    "title": "Social Media Lead Scraper for Loan Marketers",
+    "description": "Scrapes leads from social media platforms (Threads, Facebook) by extracting commenter information from posts. Ideal for loan marketers looking to identify potential customers.",
+    "version": "1.0.0",
+    "buildTag": "latest",
+    "meta": {
+        "templateId": "js-crawlee-playwright-chrome"
+    },
+    "input": "./input_schema.json",
+    "dockerfile": "../Dockerfile",
+    "storages": {
+        "dataset": {
+            "actorSpecification": 1,
+            "title": "Scraped Leads",
+            "description": "Dataset containing scraped lead information from social media comments"
+        }
+    }
+}

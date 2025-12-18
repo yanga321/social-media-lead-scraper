@@ -1,0 +1,68 @@
+{
+    "title": "Social Media Lead Scraper Input",
+    "description": "Configure the scraper to extract leads from social media post comments",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "platform": {
+            "title": "Platform",
+            "type": "string",
+            "description": "Select the social media platform to scrape",
+            "editor": "select",
+            "enum": ["threads", "facebook"],
+            "enumTitles": ["Threads", "Facebook"],
+            "default": "threads"
+        },
+        "postUrls": {
+            "title": "Post URLs",
+            "type": "array",
+            "description": "List of social media post URLs to scrape comments from",
+            "editor": "stringList",
+            "prefill": []
+        },
+        "maxComments": {
+            "title": "Maximum Comments per Post",
+            "type": "integer",
+            "description": "Maximum number of comments to scrape per post (0 = unlimited)",
+            "default": 100,
+            "minimum": 0,
+            "maximum": 10000
+        },
+        "filterByKeywords": {
+            "title": "Filter by Keywords",
+            "type": "boolean",
+            "description": "Enable to filter comments containing loan-related keywords",
+            "default": true
+        },
+        "customKeywords": {
+            "title": "Custom Keywords",
+            "type": "array",
+            "description": "Additional keywords to filter comments (leave empty to use default loan-related keywords)",
+            "editor": "stringList",
+            "prefill": []
+        },
+        "includeReplies": {
+            "title": "Include Replies",
+            "type": "boolean",
+            "description": "Include replies to comments in the scrape",
+            "default": true
+        },
+        "proxyConfiguration": {
+            "title": "Proxy Configuration",
+            "type": "object",
+            "description": "Proxy settings for the scraper",
+            "editor": "proxy",
+            "sectionCaption": "Proxy Configuration",
+            "sectionDescription": "Configure proxy settings to avoid rate limiting"
+        },
+        "maxConcurrency": {
+            "title": "Max Concurrency",
+            "type": "integer",
+            "description": "Maximum number of concurrent browser pages",
+            "default": 5,
+            "minimum": 1,
+            "maximum": 20
+        }
+    },
+    "required": ["platform", "postUrls"]
+}

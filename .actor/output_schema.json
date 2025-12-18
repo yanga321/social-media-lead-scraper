@@ -1,0 +1,75 @@
+{
+    "actorSpecification": 1,
+    "fields": {
+        "username": {
+            "type": "string",
+            "title": "Username",
+            "description": "The commenter's username"
+        },
+        "displayName": {
+            "type": "string",
+            "title": "Display Name",
+            "description": "The commenter's display name"
+        },
+        "profileUrl": {
+            "type": "string",
+            "title": "Profile URL",
+            "description": "Link to the commenter's profile"
+        },
+        "commentText": {
+            "type": "string",
+            "title": "Comment Text",
+            "description": "The content of the comment"
+        },
+        "timestamp": {
+            "type": "string",
+            "title": "Timestamp",
+            "description": "When the comment was posted"
+        },
+        "likes": {
+            "type": "integer",
+            "title": "Likes",
+            "description": "Number of likes on the comment"
+        },
+        "isReply": {
+            "type": "boolean",
+            "title": "Is Reply",
+            "description": "Whether this is a reply to another comment"
+        },
+        "platform": {
+            "type": "string",
+            "title": "Platform",
+            "description": "Source platform (threads/facebook)"
+        },
+        "sourceUrl": {
+            "type": "string",
+            "title": "Source URL",
+            "description": "URL of the original post"
+        },
+        "scrapedAt": {
+            "type": "string",
+            "title": "Scraped At",
+            "description": "Timestamp when the data was scraped"
+        },
+        "leadScore": {
+            "type": "integer",
+            "title": "Lead Score",
+            "description": "Relevance score from 0-100"
+        },
+        "leadCategory": {
+            "type": "string",
+            "title": "Lead Category",
+            "description": "Category: hot, high, medium, or low"
+        },
+        "matchedKeywords": {
+            "type": "array",
+            "title": "Matched Keywords",
+            "description": "Keywords found in the comment"
+        },
+        "loanTypeInterest": {
+            "type": "array",
+            "title": "Loan Type Interest",
+            "description": "Detected loan type interests"
+        }
+    }
+}

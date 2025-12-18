@@ -1,0 +1,19 @@
+{
+    "platform": "threads",
+    "postUrls": [
+        "https://www.threads.net/@example/post/ABC123"
+    ],
+    "maxComments": 50,
+    "filterByKeywords": true,
+    "customKeywords": [
+        "financing options",
+        "credit union",
+        "loan shark"
+    ],
+    "includeReplies": true,
+    "maxConcurrency": 3,
+    "proxyConfiguration": {
+        "useApifyProxy": true,
+        "apifyProxyGroups": ["RESIDENTIAL"]
+    }
+}
